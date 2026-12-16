@@ -1,0 +1,24 @@
+PT ADDON BUILD STATUS
+
+Source checks:
+- 126 Java source files exist under main/java.
+- fabric.mod.json is valid JSON and declares meteor entrypoint com.ptaddon.addon.PtAddon.
+- Mixin configuration is valid JSON.
+- access.aw exists at the declared path.
+- Gradle Wrapper JAR and scripts are present.
+- Java target is 21; source/resource directories are main/java and main/resources.
+
+Dependency verification:
+- The Meteor Maven snapshot directory for meteordevelopment:meteor-client:1.21.11-SNAPSHOT is publicly listed.
+- Its directory contains the timestamped JAR, POM, module metadata and sources JAR.
+- The build uses the official Meteor snapshots/releases repositories.
+
+Build status:
+- A local Gradle invocation was attempted.
+- It stopped before Gradle configuration because services.gradle.org could not be resolved (UnknownHostException).
+- No Java compilation or remapping result is available.
+- No compiled PT Addon JAR is included in this ZIP.
+
+Next verification:
+- Run ./gradlew --no-daemon clean build (Windows: gradlew.bat --no-daemon clean build).
+- A successful CI run is still required to confirm Loom configuration, all compile-time API calls and runtime compatibility.
